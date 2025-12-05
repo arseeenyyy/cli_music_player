@@ -1,0 +1,4 @@
+class TerminalUI {
+public:
+    TerminalUI();
+};
